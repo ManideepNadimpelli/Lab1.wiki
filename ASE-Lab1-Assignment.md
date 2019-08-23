@@ -9,7 +9,7 @@
 
 Created a git account and repository.Uploaded sample text file.
 
-![]()
+![](https://github.com/ManideepNadimpelli/Lab1/blob/master/GitHub.PNG?raw=true)
 
 ## Git Desktop
 
